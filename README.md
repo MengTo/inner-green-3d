@@ -51,7 +51,7 @@ sylva/
 └── README.md
 ```
 
-## With me
+## More from me
 
 - **[The Complete Shelf](https://github.com/MengTo/complete-shelf)** — an original, interactive Three.js library of seven clothbound hardcovers. [Live](https://mengto.github.io/complete-shelf/)
 - **[Towers](https://github.com/MengTo/towers)** — a tower that builds itself from the ground up in four and a half seconds. [Live](https://mengto.github.io/towers/)
